@@ -33,7 +33,7 @@ Veterans who qualify for benefits may also be interested in:
 
 - [[VA Health Care]]
 - [[Disability Compensation]]
-- [[GI Bill Education]]
+- [Veterans Eligibility Criteria]]
 - [[Employment Resources]]
 - [[Mental Health Support]]
 

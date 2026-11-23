@@ -8,7 +8,7 @@ This section contains information about programs and services available to veter
 
 ## Pages
 
-- [[Veteran Eligibility Criteria]]
+- [[Veterans Eligibility Criteria]]
 - [[VA Health Care]]
 - [[Disability Compensation]]
 - [[Employment Resources]]
