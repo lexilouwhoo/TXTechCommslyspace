@@ -1,10 +1,16 @@
 ---
-title: Housing
+title: "Housing Assistance"
+date: 2026-12-09
 ---
 
+# Housing Assistance
 
- 
- 
-## Related Categories
+Housing resources may include VA-backed home loans, refinancing options, adaptive housing assistance, homelessness prevention, and local community programs.
 
-Veterans using housing resources may also need [[healthcare-wellness/index|Healthcare and Wellness]] services.
+## Pages in This Section
+
+- [[housing-assistance|Housing Assistance Programs]]
+- [[veterans-benefits-eligibility/index|Benefits and Eligibility]]
+- [[healthcare-wellness/index|Healthcare and Wellness]]
+
+Housing programs have different eligibility rules. Confirm current details with VA or an approved housing counselor.

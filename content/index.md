@@ -1,23 +1,26 @@
 ---
 title: "ValuableVets: Veterans and Family Resource Hub"
-date:
+date: 2026-12-09
 ---
-## The index page
-
-This is the index page (`content/index.md`) of your knowledge base docs. It serves as the home page for your website.
-
 # ValuableVets: Veterans and Family Resource Hub
 
-Welcome to ValuableVets!
+Welcome to ValuableVets, a knowledge base that organizes reliable information about veterans' benefits, healthcare, education, employment, housing, and family support.
 
-This knowledge base connects veterans, military spouses,
-and families with helpful information and resources.
+This site is for educational purposes. Eligibility and benefit rules vary by program and may change, so readers should confirm current details with the Department of Veterans Affairs or another official agency.
 
-##  Main Categories
-- [[healthcare-wellness/index|Healthcare and Wellness]]  
-- [[housing/index|Housing]]  
-- [[education-career/index|Education and Career]]  
-- [[spouse-family-support/index|Spouse and Family Support]]  
-- [[veterans-benefits-eligibility/index|Veterans Benefits Eligibility]]  
+## Explore the Knowledge Base
+
 - [[veterans-defined/index|Veterans Defined]]
+- [[veterans-benefits-eligibility/index|Benefits and Eligibility]]
+- [[healthcare-wellness/index|Healthcare and Wellness]]
+- [[housing/index|Housing Assistance]]
+- [[education-career/index|Education and Career]]
+- [[spouse-family-support/index|Spouse and Family Support]]
+
+## Additional Pages
+
+- [[resource-navigation|How to Navigate Veteran Resources]]
+- [[veteran-service-organizations|Veteran Service Organizations]]
+- [[about|About This Project]]
+- [[references|References]]
 
