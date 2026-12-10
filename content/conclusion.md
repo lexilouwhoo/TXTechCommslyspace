@@ -9,6 +9,8 @@ ValuableVets organizes a broad set of resources into connected categories. The s
 
 The most important principle is to verify current requirements with official sources. A well-organized knowledge base can make information easier to discover, but it cannot replace an individualized determination by VA or another responsible agency.
 
+![[american-flag.jpg]]
+
 ## Continue Exploring
 
 - [[index|Home]]

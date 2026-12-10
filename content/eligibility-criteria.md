@@ -2,6 +2,7 @@
 title: "Eligibility Criteria"
 date: 2026-12-09
 ---
+![[branches.jpg]]
 
 # Eligibility Criteria
 
