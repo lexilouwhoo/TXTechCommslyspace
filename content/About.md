@@ -9,5 +9,4 @@ ValuableVets is a Texas Tech knowledge-base project created by Alexis Walwyn. Th
 
 The project applies principles of organization, classification, navigation, and linked information. It is not a substitute for individualized legal, medical, or benefits advice.
 
-![U.S. Flag] (assets/God Bless Our Veterans Flag.jpg)
-
+![U.S. Flag](assets/God Bless Our Veterans Flag.jpg)
